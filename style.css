@@ -1,0 +1,44 @@
+*{
+  background-color: rgb(250, 211, 126);
+}
+
+h1{
+  background-color: rgb(156, 132, 221);
+  color: white;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-style: italic;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+p{
+  background-color: rgba(224, 175, 175, 0.801);
+  color: rgb(168, 3, 3);
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-style: italic;
+  font-weight: bold;
+}
+
+li {
+  background-color: rgba(224, 175, 175, 0.801);
+  color: rgb(168, 3, 3);
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-style: italic;
+  font-weight: bold;
+}
+
+a {
+   background-color: rgba(224, 175, 175, 0.801);
+  color: rgb(168, 3, 3);
+  font-weight: bold;
+}
+
+.Email {
+  background-color: rgb(156, 132, 221);
+  color: white;
+}
+
+.Phone {
+   background-color: rgb(156, 132, 221);
+  color: white;
+}
